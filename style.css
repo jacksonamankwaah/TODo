@@ -1,0 +1,243 @@
+/* =======================
+   FONTS
+======================= */
+@font-face {
+  font-family: "poppins";
+  src: url("fonts/Poppins-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "poppins";
+  src: url("fonts/Poppins-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* =======================
+   RESET + BASE
+======================= */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+  background: #e5e7eb;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =======================
+   APP CONTAINER
+======================= */
+.app {
+  width: 100%;
+  max-width: 390px;        /* iPhone-sized */
+  height: 100vh;
+  background: #ffffff;
+  overflow: hidden;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* =======================
+   PAGES (SPA)
+======================= */
+.page {
+  width: 100%;
+  height: 100%;
+  display: none;
+  overflow-y: auto;
+
+  justify-content: center;
+}
+
+.page.active {
+  display: flex;
+}
+
+/* =======================
+   PAGE CONTENT (MAGIC)
+======================= */
+.page-content {
+  width: 100%;
+  max-width: 320px;
+  padding: 1.5rem 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+/* =======================
+   TEXT
+======================= */
+p {
+  margin: 0;
+  text-align: center;
+}
+
+.Bold-text {
+  font-weight: 600;
+}
+
+#TODo {
+  color: #f47c04;
+}
+
+.highlight-terracotta {
+  color: #ad491e;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =======================
+   IMAGES
+======================= */
+.undrawImage {
+  width: 220px;
+  height: auto;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* =======================
+   BUTTONS
+======================= */
+.btn {
+  width: 100%;
+  height: 45px;
+  border-radius: 8px;
+
+  background-color: #3c666a;
+  color: white;
+  font-weight: 600;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  user-select: none;
+}
+
+/* =======================
+   FORMS
+======================= */
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Floating label field */
+.field {
+  position: relative;
+}
+
+.field input {
+  width: 100%;
+  padding: 14px 10px;
+  font-size: 16px;
+
+  border: 1px solid #999;
+  border-radius: 6px;
+  outline: none;
+}
+
+.field label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+
+  color: #777;
+  font-size: 14px;
+  background: white;
+  padding: 0 4px;
+
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.field input:focus + label,
+.field input:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #000;
+}
+
+.error {
+  color: red;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* =======================
+   DASHBOARD
+======================= */
+#dashboard-head {
+  width: 100%;
+  padding: 1rem;
+  background-color: #813636;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+
+  border-radius: 10px;
+}
+
+#greeting {
+  font-weight: 600;
+}
+
+#tListing {
+  font-weight: 600;
+}
+
+/* =======================
+   LISTS
+======================= */
+ul {
+  width: 100%;
+  padding-left: 1rem;
+  text-align: left;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+  margin-top: auto;
+}
+
+#FooterText {
+  font-size: 0.75rem;
+  color: #777;
+  text-align: center;
+}

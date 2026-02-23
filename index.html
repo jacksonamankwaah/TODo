@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TODo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- APP CONTAINER (mobile shell) -->
+  <div class="app">
+
+    <!-- ================= GET STARTED ================= -->
+    <section id="get-started" class="page active">
+      <div class="page-content">
+
+        <img src="images/home-screen.png" alt="Home screen" class="undrawImage" />
+
+        <div class="wMessage">
+          <p>
+            <span class="Bold-text">
+              Get things done with amano™ <span id="TODo">TODo</span>
+            </span><br />
+            Welcome to the world of passion,<br />
+            get all your to-do-list.
+          </p>
+        </div>
+
+        <div class="btn" id="getStartedBtn">Get Started</div>
+
+        <footer>
+          <p id="FooterText">Powered by amano™</p>
+        </footer>
+
+      </div>
+    </section>
+
+    <!-- ================= REGISTER ================= -->
+    <section id="register" class="page">
+      <div class="page-content">
+
+        <p>
+          <span class="Bold-text">Welcome onboard!</span><br />
+          Let’s help you meet your tasks
+        </p>
+
+        <form class="form">
+          <p class="error" id="registerError"></p>
+
+          <div class="field">
+            <input type="text" id="username" required />
+            <label for="username">Username</label>
+          </div>
+
+          <div class="field">
+            <input type="email" id="email" required />
+            <label for="email">Email</label>
+          </div>
+
+          <div class="field">
+            <input type="password" id="password" required />
+            <label for="password">Password</label>
+          </div>
+
+          <div class="field">
+            <input type="password" id="confirm-password" required />
+            <label for="confirm-password">Confirm password</label>
+          </div>
+
+          <button class="btn" type="submit" id="registerBtn">Register</button>
+
+        </form>
+
+        <p class="ahac">
+          Already have an account?
+          <span class="highlight-terracotta" id="goToLogin">
+            Sign in
+          </span>
+        </p>
+
+        <footer>
+          <p id="FooterText">Powered by amano™</p>
+        </footer>
+
+      </div>
+    </section>
+
+    <!-- ================= LOGIN ================= -->
+    <section id="login" class="page">
+      <div class="page-content">
+
+        <p>
+          <span class="Bold-text">Welcome back!</span><br />
+          Let’s help you meet your tasks
+        </p>
+
+        <img src="images/welcome.png" alt="Welcome" class="undrawImage" />
+
+        <form class="form">
+          <p class="error" id="loginError"></p>
+
+          <div class="field">
+            <input type="email" id="login-email" required />
+            <label for="login-email">Email</label>
+          </div>
+
+          <div class="field">
+            <input type="password" id="login-password" required />
+            <label for="login-password">Password</label>
+          </div>
+
+          <p id="forgetPassword">Forgot password?</p>
+
+          <button class="btn" type="submit" id="loginBtn">Login</button>
+
+        </form>
+
+        <p>
+          Don’t have an account?
+          <span class="highlight-terracotta" id="goToRegister">
+            Sign up
+          </span>
+        </p>
+
+        <footer>
+          <p id="FooterText">Powered by amano™</p>
+        </footer>
+
+      </div>
+    </section>
+
+    <!-- ================= DASHBOARD ================= -->
+    <section id="dashboard" class="page">
+      <div class="page-content">
+
+        <div id="dashboard-head">
+          <img src="images/IMG_4603.jpg" alt="User avatar" class="avatar" />
+          <p>Welcome Deborah Bagyi Fusheina</p>
+        </div>
+
+        <p id="greeting">Good morning</p>
+
+        <img src="images/calender.png" alt="Calendar" class="undrawImage" />
+
+        <p id="tListing">Daily Tasks</p>
+
+        <ul>
+          <li>Do my quiet time by 9am</li>
+          <li>Check stock by 10am</li>
+          <li>Submit my NSS application by 12pm</li>
+          <li>Check on my love by 1pm</li>
+          <li>Afternoon prayers by 3pm</li>
+        </ul>
+
+        <footer>
+          <p id="FooterText">Powered by amano™</p>
+        </footer>
+
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
